@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+automation/*.log
+
+# IDE
+.idea/workspace.xml
+.idea/shelf/
+.idea/inspectionProfiles/
+
+# GNS3
+*.gns3.backup
+project-files/
+# Note: Keep the .gns3 file but ignore the heavy snapshots/disks in project-files
